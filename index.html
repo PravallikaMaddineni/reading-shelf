@@ -109,7 +109,7 @@ let books;try{books=JSON.parse(localStorage.getItem(K))}catch(e){}
 if(!Array.isArray(books))books=[];
 let tab='all',q='',sort='new',limit=48;
 // ---- Cloud sync (optional): paste your Supabase values here. Leave empty to stay local-only. ----
-const SB_URL='',SB_KEY='';
+const SB_URL='https://fexcbgmxcwpovplyblez.supabase.co',SB_KEY='sb_publishable_0aCmXY0uEz3-zs9QA8ndZw_c6VkIEhD';
 const sb=SB_URL&&SB_KEY&&window.supabase?supabase.createClient(SB_URL,SB_KEY):null;
 const st=t=>{const e=document.getElementById('st');if(e)e.textContent=t};
 let pt;
